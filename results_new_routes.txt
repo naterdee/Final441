@@ -1,0 +1,35 @@
+Source: fastflights | flights: 40 | query days: 2026-11-22 to 2026-12-09 | horizon 5d, threshold 5%
+Labeled rows: 520 from 40 flights | 'wait' rate: 41.2% (always-buy accuracy would be 58.8%)
+
+GROUPED CROSS-VALIDATION (10 folds, split by route (each fold tests on routes never seen in training); mean +/- std across folds)
+precision/recall/F1 are for the 'wait' class
+              model        accuracy       precision          recall              f1 auc (pooled)
+baseline_always_buy 0.588 +/- 0.133 0.000 +/- 0.000 0.000 +/- 0.000 0.000 +/- 0.000        0.500
+baseline_fixed_days 0.604 +/- 0.131 0.544 +/- 0.195 0.245 +/- 0.129 0.331 +/- 0.150        0.547
+logistic_regression 0.677 +/- 0.080 0.700 +/- 0.191 0.521 +/- 0.242 0.532 +/- 0.127        0.675
+      random_forest 0.717 +/- 0.128 0.727 +/- 0.190 0.627 +/- 0.224 0.628 +/- 0.154        0.741
+  gradient_boosting 0.737 +/- 0.133 0.751 +/- 0.187 0.643 +/- 0.244 0.647 +/- 0.165        0.711
+
+(fixed-days baseline tuned on all data picks N = 61 days before departure)
+
+DOLLARS SAVED (out-of-fold, buying inside each flight's observed window)
+             policy  flights avg_price avg_saved_vs_first_day pct_vs_first_day cheaper_than_first_day
+      buy_first_day       40   $142.53                 $+0.00            +0.0%                     0%
+       buy_last_day       40   $155.82                $-13.30           +11.0%                    45%
+  fixed_21_days_out       10   $159.00                 $-3.80            +0.1%                    40%
+    oracle_cheapest       40   $119.40                $+23.12           -16.5%                    80%
+baseline_fixed_days       40   $136.70                 $+5.83            -4.1%                    20%
+logistic_regression       40   $134.78                 $+7.75            -3.7%                    28%
+      random_forest       40   $142.72                 $-0.20            +0.1%                     0%
+  gradient_boosting       40   $141.32                 $+1.20            -0.4%                     5%
+Compared per flight against buying on the first observed day. Treat as indicative: windows end before departure and the sample is small.
+
+RANDOM FOREST: top features
+num__dte             0.199
+num__price           0.127
+num__vs_first        0.113
+num__ratio_to_min    0.097
+num__ratio_to_max    0.070
+num__chg1            0.062
+num__chg3            0.061
+num__dep_dow         0.047

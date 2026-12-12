@@ -1,0 +1,204 @@
+{
+  "flights": [
+    {
+      "origin": "LAX",
+      "destination": "ORD",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "LAX",
+      "destination": "ORD",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "LAX",
+      "destination": "ORD",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "LAX",
+      "destination": "ORD",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "ORD",
+      "destination": "LAX",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "ORD",
+      "destination": "LAX",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "ORD",
+      "destination": "LAX",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "ORD",
+      "destination": "LAX",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "ATL",
+      "destination": "DFW",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "ATL",
+      "destination": "DFW",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "ATL",
+      "destination": "DFW",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "ATL",
+      "destination": "DFW",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "DEN",
+      "destination": "SEA",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "DEN",
+      "destination": "SEA",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "DEN",
+      "destination": "SEA",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "DEN",
+      "destination": "SEA",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "SFO",
+      "destination": "JFK",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "SFO",
+      "destination": "JFK",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "SFO",
+      "destination": "JFK",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "SFO",
+      "destination": "JFK",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "ORD",
+      "destination": "MIA",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "ORD",
+      "destination": "MIA",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "ORD",
+      "destination": "MIA",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "ORD",
+      "destination": "MIA",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "BOS",
+      "destination": "DCA",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "BOS",
+      "destination": "DCA",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "BOS",
+      "destination": "DCA",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "BOS",
+      "destination": "DCA",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "DFW",
+      "destination": "LAS",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "DFW",
+      "destination": "LAS",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "DFW",
+      "destination": "LAS",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "DFW",
+      "destination": "LAS",
+      "departure_date": "2027-01-31"
+    },
+    {
+      "origin": "PHX",
+      "destination": "ORD",
+      "departure_date": "2026-12-17"
+    },
+    {
+      "origin": "PHX",
+      "destination": "ORD",
+      "departure_date": "2027-01-01"
+    },
+    {
+      "origin": "PHX",
+      "destination": "ORD",
+      "departure_date": "2027-01-16"
+    },
+    {
+      "origin": "PHX",
+      "destination": "ORD",
+      "departure_date": "2027-01-31"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Source: fastflights | flights: 40 | query days: 2026-11-22 to 2026-12-09 | horizon 5d, threshold 5%
+LAX-ORD departing 2027-01-16 | latest data 2026-12-09 (38 days out)
+Current cheapest fare: $119
+Model (gradient_boosting) chance the price drops by the threshold soon: 59%
+Recommendation: WAIT
