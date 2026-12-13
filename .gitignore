@@ -1,4 +1,4 @@
 api_key.txt
 *.txt
-*.csv
+fare_prices_frozen.csv
 /figures/
